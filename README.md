@@ -8,8 +8,12 @@ A battle-worn little frog with stitches, mittens and a prosthetic leg. Modeled i
 
 ## About
 
-I liked my friend's drawing and wanted to practice on it: turn a 2D character into a 3D model that is ready to be animated.
+I liked my friend's drawing and wanted to practice on it: turn a 2D character into a 3D model that is ready to be animated. 
+If you like her art, you can find her here:
 
+- **TikTok:** [@scavelle_art](https://www.tiktok.com/@scavelle_art)
+- **Instagram:** [@art_scavelle](https://www.instagram.com/art_scavelle?evlk=ZTMyMjQwN2MyazJr&utm_source=qr)
+  
 - Low-poly, flat-shaded style (about 6.8k triangles)
 - Mirrored body, with the prosthesis on one leg only
 - Looping blink animation
@@ -46,4 +50,3 @@ To blink by hand, select `Frog_body` and open **Object Properties → Custom Pro
 
 - **Character design and original drawing:** Scavelle. Used with permission; all rights to the drawing belong to the author.
 - **3D model:** [tr2n-cicobuff](https://github.com/tr2n-cicobuff). I blocked out the base mesh by following [Grant Abbitt's character modeling course](https://www.youtube.com/watch?v=TwkcUYXK3yA).
-- **AI assistance:** the reference sheets, the final shaping of the face and body, feet, mittens, prosthesis and blink setup were made with the help of Claude.
